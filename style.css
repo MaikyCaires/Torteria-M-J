@@ -24,7 +24,7 @@ body {
 }
 
 .logo {
-    width: 250px;
+    width: 220px;
     margin-bottom: 20px;
     border-radius: 50%;
 }
@@ -65,4 +65,5 @@ h1 {
 
 .secondary:hover {
     background: #b8933e;
+
 }
